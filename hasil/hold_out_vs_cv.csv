@@ -1,0 +1,7 @@
+,Hold-out Accuracy,CV Mean Accuracy,Hold-out F1 (macro),CV Mean F1 (macro),Hold-out ROC-AUC,CV Mean ROC-AUC
+Baseline (kelas mayoritas),0.7784,0.7785,0.2918,0.2918,0.5,0.5
+Decision Tree,0.9846,0.9899,0.9748,0.9839,0.9803,0.9877
+Random Forest,0.9846,0.9855,0.9747,0.9762,0.9968,0.9976
+KNN,0.9345,0.9315,0.8822,0.8722,0.9564,0.964
+SVM,0.8988,0.9046,0.8489,0.8564,0.9772,0.982
+Naive Bayes,0.8931,0.897,0.8319,0.8379,0.963,0.9666

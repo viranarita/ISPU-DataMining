@@ -1,0 +1,756 @@
+{
+  "model_terbaik": "Decision Tree",
+  "strategi_terpilih": "Tanpa penanganan",
+  "model_final": "Decision Tree + Tanpa penanganan",
+  "parameter_terbaik": {
+    "max_depth": 5,
+    "min_samples_leaf": 1
+  },
+  "fitur": [
+    "PM10",
+    "PM2.5",
+    "SO2",
+    "CO",
+    "O3",
+    "NO2"
+  ],
+  "kelas": [
+    "BAIK",
+    "SEDANG",
+    "TIDAK SEHAT"
+  ],
+  "imbalance_ratio": 7.882845188284519,
+  "ukuran_latih": 2420,
+  "ukuran_uji": 1038,
+  "uji": {
+    "Baseline (kelas mayoritas)": {
+      "metrik": {
+        "Accuracy": 0.7784200385356455,
+        "Precision (macro)": 0.2594733461785485,
+        "Recall (macro)": 0.3333333333333333,
+        "F1-Score (macro)": 0.29180209461899603,
+        "ROC-AUC (ovr, macro)": 0.5
+      },
+      "confusion_matrix": [
+        [
+          0,
+          128,
+          0
+        ],
+        [
+          0,
+          808,
+          0
+        ],
+        [
+          0,
+          102,
+          0
+        ]
+      ],
+      "laporan": {
+        "BAIK": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 128.0
+        },
+        "SEDANG": {
+          "precision": 0.7784200385356455,
+          "recall": 1.0,
+          "f1-score": 0.875406283856988,
+          "support": 808.0
+        },
+        "TIDAK SEHAT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 102.0
+        },
+        "accuracy": 0.7784200385356455,
+        "macro avg": {
+          "precision": 0.2594733461785485,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.29180209461899603,
+          "support": 1038.0
+        },
+        "weighted avg": {
+          "precision": 0.6059377563938357,
+          "recall": 0.7784200385356455,
+          "f1-score": 0.6814337932143029,
+          "support": 1038.0
+        }
+      }
+    },
+    "Decision Tree (tuned)": {
+      "metrik": {
+        "Accuracy": 0.976878612716763,
+        "Precision (macro)": 0.9605545212541622,
+        "Recall (macro)": 0.9653273231734939,
+        "F1-Score (macro)": 0.9629279676419635,
+        "ROC-AUC (ovr, macro)": 0.975868275420217
+      },
+      "confusion_matrix": [
+        [
+          118,
+          10,
+          0
+        ],
+        [
+          11,
+          795,
+          2
+        ],
+        [
+          0,
+          1,
+          101
+        ]
+      ],
+      "laporan": {
+        "BAIK": {
+          "precision": 0.9147286821705426,
+          "recall": 0.921875,
+          "f1-score": 0.9182879377431906,
+          "support": 128.0
+        },
+        "SEDANG": {
+          "precision": 0.9863523573200993,
+          "recall": 0.9839108910891089,
+          "f1-score": 0.9851301115241635,
+          "support": 808.0
+        },
+        "TIDAK SEHAT": {
+          "precision": 0.9805825242718447,
+          "recall": 0.9901960784313726,
+          "f1-score": 0.9853658536585366,
+          "support": 102.0
+        },
+        "accuracy": 0.976878612716763,
+        "macro avg": {
+          "precision": 0.9605545212541622,
+          "recall": 0.9653273231734939,
+          "f1-score": 0.9629279676419635,
+          "support": 1038.0
+        },
+        "weighted avg": {
+          "precision": 0.9769531729366068,
+          "recall": 0.976878612716763,
+          "f1-score": 0.9769106967397141,
+          "support": 1038.0
+        }
+      }
+    },
+    "Random Forest (tuned)": {
+      "metrik": {
+        "Accuracy": 0.9816955684007708,
+        "Precision (macro)": 0.9764132841328413,
+        "Recall (macro)": 0.9645345968420371,
+        "F1-Score (macro)": 0.9703947247445823,
+        "ROC-AUC (ovr, macro)": 0.9981984049155472
+      },
+      "confusion_matrix": [
+        [
+          118,
+          10,
+          0
+        ],
+        [
+          7,
+          801,
+          0
+        ],
+        [
+          0,
+          2,
+          100
+        ]
+      ],
+      "laporan": {
+        "BAIK": {
+          "precision": 0.944,
+          "recall": 0.921875,
+          "f1-score": 0.932806324110672,
+          "support": 128.0
+        },
+        "SEDANG": {
+          "precision": 0.985239852398524,
+          "recall": 0.9913366336633663,
+          "f1-score": 0.9882788402220851,
+          "support": 808.0
+        },
+        "TIDAK SEHAT": {
+          "precision": 1.0,
+          "recall": 0.9803921568627451,
+          "f1-score": 0.9900990099009901,
+          "support": 102.0
+        },
+        "accuracy": 0.9816955684007708,
+        "macro avg": {
+          "precision": 0.9764132841328413,
+          "recall": 0.9645345968420371,
+          "f1-score": 0.9703947247445823,
+          "support": 1038.0
+        },
+        "weighted avg": {
+          "precision": 0.9816048176666737,
+          "recall": 0.9816955684007708,
+          "f1-score": 0.9816171593405701,
+          "support": 1038.0
+        }
+      }
+    },
+    "KNN (tuned)": {
+      "metrik": {
+        "Accuracy": 0.9344894026974951,
+        "Precision (macro)": 0.9039033348539612,
+        "Recall (macro)": 0.8637673509998058,
+        "F1-Score (macro)": 0.8827581963315029,
+        "ROC-AUC (ovr, macro)": 0.9579391252666856
+      },
+      "confusion_matrix": [
+        [
+          106,
+          22,
+          0
+        ],
+        [
+          14,
+          783,
+          11
+        ],
+        [
+          0,
+          21,
+          81
+        ]
+      ],
+      "laporan": {
+        "BAIK": {
+          "precision": 0.8833333333333333,
+          "recall": 0.828125,
+          "f1-score": 0.8548387096774194,
+          "support": 128.0
+        },
+        "SEDANG": {
+          "precision": 0.9479418886198547,
+          "recall": 0.969059405940594,
+          "f1-score": 0.9583843329253366,
+          "support": 808.0
+        },
+        "TIDAK SEHAT": {
+          "precision": 0.8804347826086957,
+          "recall": 0.7941176470588235,
+          "f1-score": 0.8350515463917526,
+          "support": 102.0
+        },
+        "accuracy": 0.9344894026974951,
+        "macro avg": {
+          "precision": 0.9039033348539612,
+          "recall": 0.8637673509998058,
+          "f1-score": 0.8827581963315029,
+          "support": 1038.0
+        },
+        "weighted avg": {
+          "precision": 0.9333410987452757,
+          "recall": 0.9344894026974951,
+          "f1-score": 0.9334962943876113,
+          "support": 1038.0
+        }
+      }
+    },
+    "SVM (tuned)": {
+      "metrik": {
+        "Accuracy": 0.9460500963391136,
+        "Precision (macro)": 0.9001030236656066,
+        "Recall (macro)": 0.9385126472206045,
+        "F1-Score (macro)": 0.917172932824721,
+        "ROC-AUC (ovr, macro)": 0.9791288568961672
+      },
+      "confusion_matrix": [
+        [
+          117,
+          11,
+          0
+        ],
+        [
+          35,
+          768,
+          5
+        ],
+        [
+          0,
+          5,
+          97
+        ]
+      ],
+      "laporan": {
+        "BAIK": {
+          "precision": 0.7697368421052632,
+          "recall": 0.9140625,
+          "f1-score": 0.8357142857142857,
+          "support": 128.0
+        },
+        "SEDANG": {
+          "precision": 0.9795918367346939,
+          "recall": 0.9504950495049505,
+          "f1-score": 0.964824120603015,
+          "support": 808.0
+        },
+        "TIDAK SEHAT": {
+          "precision": 0.9509803921568627,
+          "recall": 0.9509803921568627,
+          "f1-score": 0.9509803921568627,
+          "support": 102.0
+        },
+        "accuracy": 0.9460500963391136,
+        "macro avg": {
+          "precision": 0.9001030236656066,
+          "recall": 0.9385126472206045,
+          "f1-score": 0.917172932824721,
+          "support": 1038.0
+        },
+        "weighted avg": {
+          "precision": 0.9509022349432623,
+          "recall": 0.9460500963391136,
+          "f1-score": 0.9475426955863823,
+          "support": 1038.0
+        }
+      }
+    },
+    "Naive Bayes (tuned)": {
+      "metrik": {
+        "Accuracy": 0.8930635838150289,
+        "Precision (macro)": 0.8121477189207833,
+        "Recall (macro)": 0.8605054439267456,
+        "F1-Score (macro)": 0.8319118843769665,
+        "ROC-AUC (ovr, macro)": 0.9630018076862373
+      },
+      "confusion_matrix": [
+        [
+          110,
+          18,
+          0
+        ],
+        [
+          56,
+          734,
+          18
+        ],
+        [
+          0,
+          19,
+          83
+        ]
+      ],
+      "laporan": {
+        "BAIK": {
+          "precision": 0.6626506024096386,
+          "recall": 0.859375,
+          "f1-score": 0.7482993197278912,
+          "support": 128.0
+        },
+        "SEDANG": {
+          "precision": 0.9520103761348897,
+          "recall": 0.9084158415841584,
+          "f1-score": 0.9297023432552248,
+          "support": 808.0
+        },
+        "TIDAK SEHAT": {
+          "precision": 0.8217821782178217,
+          "recall": 0.8137254901960784,
+          "f1-score": 0.8177339901477833,
+          "support": 102.0
+        },
+        "accuracy": 0.8930635838150289,
+        "macro avg": {
+          "precision": 0.8121477189207833,
+          "recall": 0.8605054439267456,
+          "f1-score": 0.8319118843769665,
+          "support": 1038.0
+        },
+        "weighted avg": {
+          "precision": 0.9035312554948386,
+          "recall": 0.8930635838150289,
+          "f1-score": 0.8963301283915855,
+          "support": 1038.0
+        }
+      }
+    },
+    "Decision Tree + Tanpa penanganan [MODEL FINAL]": {
+      "metrik": {
+        "Accuracy": 0.976878612716763,
+        "Precision (macro)": 0.9605545212541622,
+        "Recall (macro)": 0.9653273231734939,
+        "F1-Score (macro)": 0.9629279676419635,
+        "ROC-AUC (ovr, macro)": 0.975868275420217
+      },
+      "confusion_matrix": [
+        [
+          118,
+          10,
+          0
+        ],
+        [
+          11,
+          795,
+          2
+        ],
+        [
+          0,
+          1,
+          101
+        ]
+      ],
+      "laporan": {
+        "BAIK": {
+          "precision": 0.9147286821705426,
+          "recall": 0.921875,
+          "f1-score": 0.9182879377431906,
+          "support": 128.0
+        },
+        "SEDANG": {
+          "precision": 0.9863523573200993,
+          "recall": 0.9839108910891089,
+          "f1-score": 0.9851301115241635,
+          "support": 808.0
+        },
+        "TIDAK SEHAT": {
+          "precision": 0.9805825242718447,
+          "recall": 0.9901960784313726,
+          "f1-score": 0.9853658536585366,
+          "support": 102.0
+        },
+        "accuracy": 0.976878612716763,
+        "macro avg": {
+          "precision": 0.9605545212541622,
+          "recall": 0.9653273231734939,
+          "f1-score": 0.9629279676419635,
+          "support": 1038.0
+        },
+        "weighted avg": {
+          "precision": 0.9769531729366068,
+          "recall": 0.976878612716763,
+          "f1-score": 0.9769106967397141,
+          "support": 1038.0
+        }
+      }
+    }
+  },
+  "holdout_awal": {
+    "Baseline (kelas mayoritas)": {
+      "metrik": {
+        "Accuracy": 0.7784200385356455,
+        "Precision (macro)": 0.2594733461785485,
+        "Recall (macro)": 0.3333333333333333,
+        "F1-Score (macro)": 0.29180209461899603,
+        "ROC-AUC (ovr, macro)": 0.5
+      },
+      "confusion_matrix": [
+        [
+          0,
+          128,
+          0
+        ],
+        [
+          0,
+          808,
+          0
+        ],
+        [
+          0,
+          102,
+          0
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "metrik": {
+        "Accuracy": 0.9845857418111753,
+        "Precision (macro)": 0.9744791465615487,
+        "Recall (macro)": 0.9752025294441209,
+        "F1-Score (macro)": 0.9748281571342213,
+        "ROC-AUC (ovr, macro)": 0.9803491368177587
+      },
+      "confusion_matrix": [
+        [
+          121,
+          7,
+          0
+        ],
+        [
+          6,
+          800,
+          2
+        ],
+        [
+          0,
+          1,
+          101
+        ]
+      ]
+    },
+    "Random Forest": {
+      "metrik": {
+        "Accuracy": 0.9845857418111753,
+        "Precision (macro)": 0.9841690774670524,
+        "Recall (macro)": 0.9657722206044134,
+        "F1-Score (macro)": 0.9747489310507405,
+        "ROC-AUC (ovr, macro)": 0.9967768986988489
+      },
+      "confusion_matrix": [
+        [
+          118,
+          10,
+          0
+        ],
+        [
+          4,
+          804,
+          0
+        ],
+        [
+          0,
+          2,
+          100
+        ]
+      ]
+    },
+    "KNN": {
+      "metrik": {
+        "Accuracy": 0.9344894026974951,
+        "Precision (macro)": 0.9063607085346215,
+        "Recall (macro)": 0.8609119183977221,
+        "F1-Score (macro)": 0.8822024169449046,
+        "ROC-AUC (ovr, macro)": 0.9563942007302751
+      },
+      "confusion_matrix": [
+        [
+          106,
+          22,
+          0
+        ],
+        [
+          14,
+          784,
+          10
+        ],
+        [
+          0,
+          22,
+          80
+        ]
+      ]
+    },
+    "SVM": {
+      "metrik": {
+        "Accuracy": 0.8988439306358381,
+        "Precision (macro)": 0.7954053626336982,
+        "Recall (macro)": 0.9297198561767942,
+        "F1-Score (macro)": 0.8488754758880398,
+        "ROC-AUC (ovr, macro)": 0.9772443541436661
+      },
+      "confusion_matrix": [
+        [
+          117,
+          11,
+          0
+        ],
+        [
+          51,
+          715,
+          42
+        ],
+        [
+          0,
+          1,
+          101
+        ]
+      ]
+    },
+    "Naive Bayes": {
+      "metrik": {
+        "Accuracy": 0.8930635838150289,
+        "Precision (macro)": 0.8121477189207833,
+        "Recall (macro)": 0.8605054439267456,
+        "F1-Score (macro)": 0.8319118843769665,
+        "ROC-AUC (ovr, macro)": 0.9630018076862373
+      },
+      "confusion_matrix": [
+        [
+          110,
+          18,
+          0
+        ],
+        [
+          56,
+          734,
+          18
+        ],
+        [
+          0,
+          19,
+          83
+        ]
+      ]
+    }
+  },
+  "cv_oof": {
+    "Baseline (kelas mayoritas)": {
+      "metrik": {
+        "Accuracy": 0.7784846732215154,
+        "Precision (macro)": 0.25949489107383844,
+        "Recall (macro)": 0.3333333333333333,
+        "F1-Score (macro)": 0.2918157181571816,
+        "ROC-AUC (ovr, macro)": 0.5
+      },
+      "confusion_matrix": [
+        [
+          0,
+          425,
+          0
+        ],
+        [
+          0,
+          2692,
+          0
+        ],
+        [
+          0,
+          341,
+          0
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "metrik": {
+        "Accuracy": 0.9898785425101214,
+        "Precision (macro)": 0.983322101989803,
+        "Recall (macro)": 0.9845187204223325,
+        "F1-Score (macro)": 0.9838980643538987,
+        "ROC-AUC (ovr, macro)": 0.9877340013575694
+      },
+      "confusion_matrix": [
+        [
+          412,
+          13,
+          0
+        ],
+        [
+          19,
+          2673,
+          0
+        ],
+        [
+          0,
+          3,
+          338
+        ]
+      ]
+    },
+    "Random Forest": {
+      "metrik": {
+        "Accuracy": 0.9855407750144592,
+        "Precision (macro)": 0.9841963681243296,
+        "Recall (macro)": 0.9686787507637252,
+        "F1-Score (macro)": 0.9762945470098977,
+        "ROC-AUC (ovr, macro)": 0.9974980701472688
+      },
+      "confusion_matrix": [
+        [
+          396,
+          29,
+          0
+        ],
+        [
+          14,
+          2678,
+          0
+        ],
+        [
+          0,
+          7,
+          334
+        ]
+      ]
+    },
+    "KNN": {
+      "metrik": {
+        "Accuracy": 0.9314632735685368,
+        "Precision (macro)": 0.9157185909026789,
+        "Recall (macro)": 0.8376797258885166,
+        "F1-Score (macro)": 0.8726236781231531,
+        "ROC-AUC (ovr, macro)": 0.9638421865192933
+      },
+      "confusion_matrix": [
+        [
+          340,
+          85,
+          0
+        ],
+        [
+          35,
+          2630,
+          27
+        ],
+        [
+          0,
+          90,
+          251
+        ]
+      ]
+    },
+    "SVM": {
+      "metrik": {
+        "Accuracy": 0.9045691150954309,
+        "Precision (macro)": 0.8033368906391601,
+        "Recall (macro)": 0.9345877318826333,
+        "F1-Score (macro)": 0.8560173029438376,
+        "ROC-AUC (ovr, macro)": 0.9819148230889311
+      },
+      "confusion_matrix": [
+        [
+          393,
+          32,
+          0
+        ],
+        [
+          153,
+          2398,
+          141
+        ],
+        [
+          0,
+          4,
+          337
+        ]
+      ]
+    },
+    "Naive Bayes": {
+      "metrik": {
+        "Accuracy": 0.8970503181029497,
+        "Precision (macro)": 0.8231910152343592,
+        "Recall (macro)": 0.8607992955998572,
+        "F1-Score (macro)": 0.8376274445631665,
+        "ROC-AUC (ovr, macro)": 0.9664032184669148
+      },
+      "confusion_matrix": [
+        [
+          365,
+          60,
+          0
+        ],
+        [
+          183,
+          2461,
+          48
+        ],
+        [
+          0,
+          65,
+          276
+        ]
+      ]
+    }
+  }
+}

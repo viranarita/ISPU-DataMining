@@ -1,0 +1,7 @@
+Model,Train Accuracy,Test Accuracy,Accuracy Gap,Train F1 (macro),Test F1 (macro),F1 Gap,Diagnosis
+Baseline (kelas mayoritas),0.7785,0.7784,0.0001,0.2918,0.2918,0.0,Indikasi underfitting
+Decision Tree,1.0,0.9846,0.0154,1.0,0.9748,0.0252,Good fit
+Random Forest,1.0,0.9846,0.0154,1.0,0.9747,0.0253,Good fit
+KNN,0.9496,0.9345,0.0151,0.9069,0.8822,0.0247,Good fit
+SVM,0.9099,0.8988,0.0111,0.8654,0.8489,0.0165,Good fit
+Naive Bayes,0.8992,0.8931,0.0061,0.8404,0.8319,0.0084,Good fit

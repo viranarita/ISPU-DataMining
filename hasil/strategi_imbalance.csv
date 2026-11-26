@@ -1,0 +1,6 @@
+Strategi,Akurasi,F1 macro,Recall Tidak Sehat
+Tanpa penanganan,0.988,0.9804,0.9791
+Class weight balanced,0.988,0.9804,0.9791
+Random Undersampling,0.9818,0.9708,0.9791
+Tomek Links,0.988,0.9804,0.9791
+SMOTE,0.9872,0.9788,0.9791

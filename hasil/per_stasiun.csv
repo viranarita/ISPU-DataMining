@@ -1,0 +1,6 @@
+stasiun,Jumlah uji,Akurasi,F1 weighted,Jumlah salah
+DKI1 Bundaran HI,197.0,0.9746,0.9739,5.0
+DKI2 Kelapa Gading,218.0,0.9908,0.9909,2.0
+DKI3 Jagakarsa,215.0,0.9628,0.9656,8.0
+DKI4 Lubang Buaya,190.0,0.9842,0.9843,3.0
+DKI5 Kebon Jeruk,218.0,0.9725,0.9719,6.0

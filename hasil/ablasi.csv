@@ -1,0 +1,8 @@
+Skenario,Akurasi,F1 macro
+Semua fitur,0.988,0.9804
+Tanpa PM10,0.9802,0.9687
+Tanpa PM2.5,0.8285,0.6526
+Tanpa SO2,0.9599,0.941
+Tanpa CO,0.988,0.9804
+Tanpa O3,0.988,0.9804
+Tanpa NO2,0.9864,0.9779

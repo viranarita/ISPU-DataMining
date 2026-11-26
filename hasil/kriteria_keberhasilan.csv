@@ -1,0 +1,4 @@
+Kriteria,Nilai,Terpenuhi
+F1 macro model final lebih tinggi dari baseline,0.9629 vs 0.2918,True
+"Recall kelas Tidak Sehat minimal 0,80",0.9902,True
+"Selisih F1 macro latih dan uji maksimal 0,05",0.0219,True

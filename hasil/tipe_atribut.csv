@@ -1,0 +1,14 @@
+Atribut,Tipe data,Deskripsi,Peran
+periode_data,Numerik (interval),"Bulan pengukuran, format tahun lalu bulan (YYYYMM)",Identitas waktu
+bulan,Numerik diskrit (ordinal),Nomor bulan (1 sampai 12),Identitas waktu
+tanggal,Numerik diskrit,Tanggal dalam bulan (1 sampai 31),Identitas waktu
+stasiun,Kategorikal nominal,Stasiun pemantau kualitas udara (SPKU),Identitas lokasi
+pm_sepuluh,Numerik (rasio),Sub-indeks ISPU partikel PM10,Fitur
+pm_duakomalima,Numerik (rasio),Sub-indeks ISPU partikel PM2.5,Fitur
+sulfur_dioksida,Numerik (rasio),Sub-indeks ISPU SO2,Fitur
+karbon_monoksida,Numerik (rasio),Sub-indeks ISPU CO,Fitur
+ozon,Numerik (rasio),Sub-indeks ISPU O3,Fitur
+nitrogen_dioksida,Numerik (rasio),Sub-indeks ISPU NO2,Fitur
+max,Numerik (rasio),Nilai ISPU tertinggi dari keenam polutan,"Diagnostik, bukan fitur (leakage)"
+parameter_pencemar_kritis,Kategorikal nominal,Polutan dengan nilai tertinggi,"Diagnostik, bukan fitur (leakage)"
+kategori,Kategorikal ordinal,Kategori ISPU (Baik < Sedang < Tidak Sehat < ...),Label (target)

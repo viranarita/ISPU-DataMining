@@ -1,0 +1,9 @@
+Langkah,Jumlah baris sesudah
+Data mentah,3501
+Standarisasi nama stasiun,3501
+Buang tanggal tidak valid,3500
+Buang label kosong atau TIDAK ADA DATA,3480
+Buang kelas yang terlalu langka,3479
+Buang label tidak konsisten dengan max,3458
+Buang baris tanpa nilai polutan,3458
+Buang duplikat,3458

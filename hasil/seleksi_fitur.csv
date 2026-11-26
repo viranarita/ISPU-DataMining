@@ -1,0 +1,12 @@
+Atribut,Keputusan,Alasan
+"periode_data, bulan, tanggal",Tidak dipakai,"Atribut waktu sudah diwakili tanggal_lengkap yang dipakai untuk eksplorasi. Kategori ISPU ditentukan oleh nilai polutan, bukan oleh waktu, sehingga relevansinya rendah."
+stasiun,Tidak dipakai,"Kategori ditentukan oleh nilai polutan, bukan lokasi. Dipakai hanya untuk analisis kinerja per stasiun pada tahap Evaluation."
+pm_sepuluh,Dipakai,"Sub-indeks polutan penentu kategori. Memiliki missing value, ditangani dengan imputasi median di dalam Pipeline."
+pm_duakomalima,Dipakai,Sub-indeks polutan penentu kategori.
+sulfur_dioksida,Dipakai,Sub-indeks polutan penentu kategori.
+karbon_monoksida,Dipakai,Sub-indeks polutan penentu kategori.
+ozon,Dipakai,Sub-indeks polutan penentu kategori.
+nitrogen_dioksida,Dipakai,Sub-indeks polutan penentu kategori.
+max,Tidak dipakai,"Label diturunkan langsung dari max melalui aturan ambang batas, sehingga memakainya sebagai fitur adalah data leakage."
+parameter_pencemar_kritis,Tidak dipakai,"Turunan dari nilai tertinggi antar polutan (redundan dengan max), memiliki missing value, dan juga menyebabkan leakage."
+kategori,Label (target),Kelas yang diklasifikasikan.
